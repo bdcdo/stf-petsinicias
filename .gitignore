@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Segredos — token da API do BrightData
+.env
+
+# Editor / OS
+.claude/
+.ipynb_checkpoints/
+.DS_Store
+
+# Certificado SSL do BrightData (binário, não versionar)
+brightdata_ssl/
+
+# Artefatos gerados em runtime (ignora o conteúdo, mantém a pasta)
+debug/*
+downloads/*
+logs/*
+reports/*
+*.log
+!debug/.gitkeep
+!downloads/.gitkeep
+!logs/.gitkeep
+!reports/.gitkeep

@@ -1,0 +1,14 @@
+[project]
+name = "stf-petsinicias"
+version = "0.1.0"
+description = "Download em lote de peças (petições iniciais) de processos do STF via BrightData Web Unlocker."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.14.2",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "python-dotenv>=1.0.1",
+    "requests>=2.32.5",
+    "tqdm>=4.67.1",
+]
